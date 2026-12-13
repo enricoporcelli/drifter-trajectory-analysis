@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Large data and model output (re-downloadable / re-generatable)
+data/
+output/
+*.nc
+*.zarr/

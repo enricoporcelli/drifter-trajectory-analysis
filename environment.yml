@@ -1,0 +1,16 @@
+name: drifters
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - parcels
+  - xarray
+  - netcdf4
+  - zarr
+  - cartopy
+  - matplotlib
+  - jupyterlab
+  - pip
+  - pip:
+      - copernicusmarine
+      - clouddrift
