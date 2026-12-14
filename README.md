@@ -25,7 +25,7 @@ conda activate drifters
 
 ## Plan
 
-See \[DEVELOPMENT\_PLAN.md](DEVELOPMENT\_PLAN.md) for the 10-day roadmap.
+See [DEVELOPMENT\_PLAN.md](DEVELOPMENT_PLAN.md) for the 10-day roadmap.
 
 
 
